@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container
+{
+    display: flex;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fCaBvfNVHX8sNJrlAZkbySoaPZaxJl1Xf9O4agL-fQ&s=10");
+    padding: 40px 60px; /*Top&bottom left*right*/
+    box-sizing: border-box;
+    justify-content: space-between;
+}
+
+.image img
+{
+    border-radius: 20px;
+}
