@@ -1,20 +1,176 @@
+html{
+    scroll-behavior: smooth;
+}
 body {
     margin: 0;
     padding: 0;
 }
+p
+{
+    font-family: "Delius",cursive;
+    color:beige;
 
+}
+a
+{
+    color:beige; 
+    text-decoration: none;
+}
+
+a:hover
+{
+    /*mouse over link*/
+    color:white;
+}
 .container
 {
     display: flex;
+    flex-direction: column;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
         url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fCaBvfNVHX8sNJrlAZkbySoaPZaxJl1Xf9O4agL-fQ&s=10");
+}
+.ile
+{
+    display: flex;
     padding: 40px 60px; /*Top&bottom left*right*/
     box-sizing: border-box;
     justify-content: space-between;
 }
+.navigation
+{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top:0;
 
+
+}
+.logo img
+{
+    width: 150px;
+}
+.btns nav
+{
+    display: flex;
+    font-family: "Delius",cursive;
+    font-size: 20px;
+    gap: 20px; 
+}
 .image img
 {
-    border-radius: 20px;
+    border-radius: 25px;
+}
+
+h1
+{
+    color:coral;
+    font-size:600%;
+    /*font-family*/
+}
+
+h2
+{
+    font-size: 45px;
+    color:coral;
+    font-family: "Lora",serif;
+    text-shadow: 2px 2px 2px #aaa;
+    font-weight: 700;
+}
+
+h1, h2 {
+    margin: 0;
+}
+.assane
+{
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("https://static.wikia.nocookie.net/netflix/images/7/7f/Chapter10dAssaneBabakar.png/revision/latest/scale-to-width-down/250?cb=20210624135558");
+    background-size: cover;
+    padding-top: 30px;
+}
+.assane-intro
+{
+    max-width: 750px;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.7;
+    margin: 0 auto;
+}
+.casts
+{
+    display:flex;
+    flex-direction: column;
+    background-image: 
+        url("https://i.pinimg.com/474x/60/ba/f4/60baf4a460e9dfc44d4983731ff12e28.jpg");
+    background-size: cover;
+    padding-bottom: 30px;
+    align-items: center;
+
+}
+
+.first-half,
+.second-half {
+    display: flex;
+    flex-direction: column;
+}
+.casts-content
+{
+    display: flex;
+    gap: 20px;
+
+}
+
+.second-half img
+{
+    width:300px;
+    align-self: center;
+}
+
+.second-half
+{
+    position: relative;
+}
+
+button
+{
+    background-color: aqua;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 15px;
+    border-radius: 8px;
+    cursor:grabbing;
+    align-self:center; /*flex-start or center*/
+
+
+}
+blockquote {
+    max-width: 500px;
+    font-size: 1.3rem;
+    font-style: italic;
+    line-height: 1.6;
+    color: azure;
+}
+
+blockquote cite {
+    display: block;
+    font-size: 1.2rem;
+    font-style: normal;
+    text-align:right
+}
+
+.woof
+{
+    font-family: "Shantell sans",sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    position: absolute;
+    top:50%;
+    left:75%;
+    visibility: hidden;
+}
+
+.woof.show
+{
+    visibility: visible;
 }

@@ -1,18 +1,81 @@
 <!DOCTYPE html>
 <html >
     <head>
-        <link rel="stylesheet" href="style.css"/>
         <!--head contains metadata about the html-->
-        <title>My take on Assane Diop</title>
+        <link rel="icon" href="lupin favicon.jpg"/>
+        <link rel="stylesheet" href="style.css"/>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Delius&family=Handlee&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+
+        <title>Assane Diop-Lupin</title>
     </head>
     <body>
         <div class="container">
-            <div class="text">
-                <h1 style="color:coral; font-size:600%;">The GentleMan<br>Theif</h1>
+            <div class="navigation"> 
+                <div class="logo">
+                    <a href="index.html">
+                    <img src="Lupin Cane Logo.png" alt="Lupin logo">
+                    </a>
+                </div>
+                <div class="btns"> 
+                    <nav> 
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                    </nav>
+                </div>
             </div>
-            <div class="image">
-                <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzyKhjRTAshCEp0mvTWfRg5WXqmmOtUiAtcQNGlAdGFcgfRJHYSaAi8_4&s=10" alt="Assane Diop and his mask chair" width="400" height="400">
+            <div class="ile">
+                <div class="text" id="home">
+                    <h1>The GentleMan<br>Thief</h1>
+                </div>
+                <div class="image">
+                    <img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzyKhjRTAshCEp0mvTWfRg5WXqmmOtUiAtcQNGlAdGFcgfRJHYSaAi8_4&s=10" alt="Assane Diop and his mask chair" width="400" height="400">
+                </div>
             </div>
         </div>
+        <div class="assane" id="about">
+            <h2 style="text-align:center;">Who is Assane Diop?</h2>
+            <p class = "assane-intro">Born to Babakar and Mariama Diop, Assane was a young boy from Senegal whose childhood took a dramatic turn following his father's death, Assane found himself having to navigate life without the one person who had given him a sense of security and belonging. The famous gentleman thief, <b>Arsène Lupin</b> became a means of self-discovery for him, offering him the freedom to construct, shed and assume identities. For a man whose profession involves deception, he has a remarkable way with women, as Claire and Juliette would certainly know. His first taste of crime was when he stole a violin from Lorenzo's store as a teenager so that Claire, who at the time was his girlfriend, could use it at an audition.  Assane is hardly your conventional criminal. However, beneath all that brilliance lies a rather inconvenient flaw: his obsession with control often makes him reckless with the feelings and lives of those closest to him. For a man so skilled at anticipating everyone else's moves, he can be surprisingly blind to the consequences of his own. <q><b>What will Lupin do?</b></q></p>
+        </div>
+        <div class="casts">
+            <h2>Favorite Quotes</h2>
+            <div class="casts-content">
+                <div class="first-half">
+                    <blockquote>You underestimated me, you didn't look at me, you saw me, but didn't really look<cite>Assane Diop</cite></blockquote>
+                    <p><b>Benjamin Férel:</b> <q></q></p>
+                    <p><b>Raoul Diop:</b> <q></q></p>
+                    <p><b>Claire Laurent:</b> <q></q></p>
+                    <p><b>Juliette Pellegrini:</b> <q></q></p>
+                </div>
+
+                <div class="second-half">
+                    <blockquote>Lupin doesn't kill. He's a gentleman theif<cite>Youssef Guédira</cite></blockquote>
+                    <p><b>J'accuse</b></p>
+                    <img src="Happy Scruffy Terrier transparent.png" alt="Animated image of J'accuse">
+                    <span id = "dog" class="woof">woof<br> woof</span>
+                    <button onclick="myFunc()">Say "Pellegrini"</button>
+
+                </div>
+
+                <script>
+                    const dog = document.getElementById("dog");
+                    let timer;
+                    function myFunc()
+                    {
+                        clearTimeout(timer);
+                        dog.classList.add("show");
+                        timer = setTimeout(hideWoof,4000);
+                    }
+
+                    function hideWoof()
+                    {
+                        dog.classList.remove("show");
+                    }
+                </script>
+            </div>
+
+        </div>
     </body>
-</html>
+</html> 
