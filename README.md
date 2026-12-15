@@ -16,5 +16,5 @@ I made this website for the Netflix series Lupin. It's an amazing series, I love
 # Disclaimer
 It's an unofficial, non-commercial, fan-made website created out of appreciation for Lupin. All trademarks, character names, logos, pictures, e.t.c. referenced or displayed belong to their respective owners. I am not claiming any ownership.
 
-Try it out at (link)
+Try it out [here](https://esther-365.github.io/Tickets-Lupin/)
 
