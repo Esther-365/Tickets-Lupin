@@ -1,3 +1,7 @@
+*
+{
+    box-sizing: border-box;
+}
 html{
     scroll-behavior: smooth;
 }
@@ -26,28 +30,74 @@ a:hover
     /*mouse over link*/
     color:white;
 }
+
+h1
+{
+    color:coral;
+    font-size: clamp(2.75rem, 10vw, 6rem);
+    /*font-family*/
+}
+
+h2
+{
+    font-size: clamp(1.8rem, 6vw, 45px);
+    color:coral;
+    font-family: "Lora",serif;
+    text-shadow: 2px 2px 2px #aaa;
+    font-weight: 700;
+}
+
+h3
+{
+    color:aliceblue;
+    font-style: italic;
+    font-size: clamp(1.3rem, 5vw, 30px);
+    margin: 10px;
+}
+h1, h2 {
+    margin: 0;
+}
+
 pre
 {
     font-family: "Special Elite",system-ui;
     color: azure;
-    font-size: 30px;
+    font-size: clamp(16px, 4vw, 30px);
     white-space: pre-wrap;
 }
+
+img
+{
+    max-width: 100%;
+    /*height: auto;*/
+}
+
 .container
 {
     display: flex;
     flex-direction: column;
-    background-image:
-        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
-        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fCaBvfNVHX8sNJrlAZkbySoaPZaxJl1Xf9O4agL-fQ&s=10");
+    flex-wrap: wrap;
 }
 .ile
 {
     display: flex;
+    flex-shrink: 1;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-fCaBvfNVHX8sNJrlAZkbySoaPZaxJl1Xf9O4agL-fQ&s=10");
+    
     padding: clamp(20px,4vw,60px); /*Top&bottom left*right*/
     box-sizing: border-box;
     justify-content: space-between;
     align-items: center;
+}
+
+.ile .image img
+{
+    width: clamp(260px, 38vw, 700px);
+    height: auto;
+    object-fit: cover;
+    border-radius: 25px;
 }
 
 .text
@@ -58,6 +108,7 @@ pre
 .navigation
 {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     position: sticky;
@@ -77,39 +128,11 @@ pre
     font-size: 20px;
     gap: 20px; 
 }
-.image img
-{
-    border-radius: 25px;
-}
 
-h1
-{
-    color:coral;
-    font-size:600%;
-    /*font-family*/
-}
-
-h2
-{
-    font-size: 45px;
-    color:coral;
-    font-family: "Lora",serif;
-    text-shadow: 2px 2px 2px #aaa;
-    font-weight: 700;
-}
-
-h3
-{
-    color:aliceblue;
-    font-style: italic;
-    font-size:30px;
-    margin: 10px;
-}
-h1, h2 {
-    margin: 0;
-}
 .assane
 {
+    display: flex;
+    flex-direction: column;
     background-image: 
         linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
         url("https://static.wikia.nocookie.net/netflix/images/7/7f/Chapter10dAssaneBabakar.png/revision/latest/scale-to-width-down/250?cb=20210624135558");
@@ -123,6 +146,8 @@ h1, h2 {
     text-align: justify;
     line-height: 1.7;
     margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
 }
 .casts
 {
@@ -155,10 +180,28 @@ h1, h2 {
     align-self: center;
 }
 
-.second-half
+.barking
 {
     position: relative;
 }
+
+.woof
+{
+    font-family: "Shantell sans",sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    position: absolute;
+    top:28%;
+    left:45%;
+    visibility: hidden;
+    color: coral;
+}
+
+.woof.show
+{
+    visibility: visible;
+}
+
 
 button
 {
@@ -187,22 +230,6 @@ blockquote cite {
     text-align:right
 }
 
-.woof
-{
-    font-family: "Shantell sans",sans-serif;
-    font-weight: 400;
-    font-size: 35px;
-    position: absolute;
-    top:45%;
-    left:68%;
-    visibility: hidden;
-}
-
-.woof.show
-{
-    visibility: visible;
-}
-
 .disguise
 {
     display: flex;
@@ -215,8 +242,12 @@ blockquote cite {
 {
     margin-top: 20px;
     display: grid;
-    grid-template-columns: repeat(3, 0.05fr);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
     gap: 20px;
+    max-width: 880px;
+    width: 100%;
+    padding:0 16px;
+    justify-items: center;
 }
 
 .image-overlay
@@ -235,15 +266,12 @@ blockquote cite {
     transition: opacity 0.5s ease-in-out;
     background-color: rgba(0, 0, 0, 0.4);
     border-radius: 30px;
-
-
 }
 
 .image-overlay .overlay-box:hover 
 {
     opacity: 1;
 }
-
 
 .overlay-text
 {
@@ -255,11 +283,12 @@ blockquote cite {
 
 .disguise-grid img
 {
-    width: 280px;
-    height: 300px;
+    width: 100%;
+    height: auto;
     object-fit: cover;
     object-position: center top;
     border-radius: 30px;
+    aspect-ratio: 14 / 15; /*width / height*/
 }
 
 .lyrics
@@ -268,6 +297,7 @@ blockquote cite {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     /*background-image: url("images/assane final.webp");*/
 }
 
@@ -288,4 +318,61 @@ footer
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+/*Recommended for phones and protraits tablets*/
+@media (max-width: 768px)
+{
+    .ile
+    {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .ile .image img
+    {
+        width: min(100%, 420px);
+    }
+    .casts-content
+    {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+    blockquotes{margin: 16px 0;}
+}
+
+/* for non-cursor devices*/
+@media(hover: none)
+{
+    .image-overlay
+    {
+        margin:10px
+    }
+
+    .image-overlay .overlay-box
+    {
+        opacity: 1;
+        background-color: transparent;
+        align-items: flex-end;
+    }
+    .overlay-text
+    {
+        position:static;
+        margin: 0;
+        padding: 10px;
+        justify-content: center;
+        text-align: center;
+        font-size: 1.5rem;
+        font-weight: bold;
+        background-color: rgba(0, 0, 0, 0.65);
+        border-radius: 0 0 30px 30px;
+        width: 100%
+    }
+
+}
+#home #about #quotes #disguises #lyrics 
+{
+    scroll-margin-top: 110px; 
 }
