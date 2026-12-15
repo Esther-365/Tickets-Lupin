@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tickets-Lupin
 I made this website for the Netflix series Lupin. It's an amazing series, I love his disguises and numerous escapes, so I made my tickets project based on him. 
 
@@ -18,3 +19,6 @@ It's an unofficial, non-commercial, fan-made website created out of appreciation
 
 Try it out at (link)
 
+=======
+# Ticket- Lupin
+>>>>>>> 4f785e820e857982e7fcc9fa1a38e61c9b4ef7e1
